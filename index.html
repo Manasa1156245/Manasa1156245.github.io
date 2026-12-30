@@ -822,16 +822,7 @@ PROJECTS.forEach(p => {
 ${p.link ? `<a href="${p.link}" target="_blank" class="project-link">View Project →</a>` : ''}
   </div>`;
 });
-  ${p.link ? `
-  <div class="proj-links">
-    <a href="${p.link}"
-       target="_blank"
-       rel="noopener noreferrer"
-       class="proj-link">
-       View Project on GitHub ↗
-    </a>
-  </div>
-` : ''}
+  
 
 // Timeline
 const tlWrap = document.getElementById('timeline');
