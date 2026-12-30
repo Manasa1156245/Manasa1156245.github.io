@@ -686,9 +686,9 @@ const PROJECTS = [
     'Power BI',
     'Power Query',
     'DAX',
-    'Excel',
-    'Data Visualization',
-    'Data Analysis'
+    'Microsoft Excel',
+    'Data Analysis',
+    'Data Visualization'
   ],
   url: 'https://github.com/Manasa1156245/Global-Ecommerce-Sales-Analysis',
   linkLabel: 'View Project on GitHub',
@@ -696,10 +696,11 @@ const PROJECTS = [
     'Total Sales: $484,559.34',
     'Total Profit: $158,872.32',
     'Profit Margin: 32.79%',
-    '2,000 Orders'
+    'Average Discount: 8.57%',
+    'Loss-Making Orders: 272'
   ]
 },
-  {
+    {
     emoji:'🛡️',
     name:'Smart Security Surveillance',
     desc:'Video-based surveillance solution to detect violent or anomalous activity in CCTV footage. Built an automated alerting pipeline that flags suspicious clips — improving detection coverage and speeding incident triage.',
@@ -821,6 +822,16 @@ PROJECTS.forEach(p => {
 ${p.link ? `<a href="${p.link}" target="_blank" class="project-link">View Project →</a>` : ''}
   </div>`;
 });
+  ${p.link ? `
+  <div class="proj-links">
+    <a href="${p.link}"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="proj-link">
+       View Project on GitHub ↗
+    </a>
+  </div>
+` : ''}
 
 // Timeline
 const tlWrap = document.getElementById('timeline');
